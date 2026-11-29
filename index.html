@@ -781,7 +781,7 @@ sec.style.display = visible ? "" : "none";
 <a href="#contact">Contact</a>
 </nav>
 <div class="toggle-group">
-<button class="mobile-btn" id="mobileBtn" onclick="toggleMobile()" aria-label="Menu">
+<button class="mobile-btn" id="mobileBtn" onclick="toggleMobile()" aria-label="Menu" aria-expanded="false" aria-controls="nav">
 <span></span><span></span><span></span>
 </button>
 <button class="theme-btn" onclick="toggleDark()" aria-label="Toggle theme" id="themeBtn">🌙</button>
@@ -1096,14 +1096,17 @@ topLangs.src = isDark
 }
 
 function toggleMobile(){
-document.getElementById("nav").classList.toggle("open");
-document.getElementById("mobileBtn").classList.toggle("active");
+const open = document.getElementById("nav").classList.toggle("open");
+const btn = document.getElementById("mobileBtn");
+btn.classList.toggle("active", open);
+btn.setAttribute("aria-expanded", open);
 }
 
 document.querySelectorAll("nav a").forEach(a => {
 a.addEventListener("click", () => {
 document.getElementById("nav").classList.remove("open");
 document.getElementById("mobileBtn").classList.remove("active");
+document.getElementById("mobileBtn").setAttribute("aria-expanded", "false");
 });
 });
 
@@ -1171,7 +1174,7 @@ if(img) img.outerHTML = `
 const today = new Date(); today.setHours(0,0,0,0);
 const yearAgo = new Date(today); yearAgo.setFullYear(yearAgo.getFullYear()-1);
 const yearDays = data.contributions.flat().filter(d => { const dt = new Date(d.date); return dt >= yearAgo && dt <= today; });
-const lvls = {0:"",1:"l1",2:"l2",3:"l3",4:"l4"};
+const lvls = {0:"",1:"l1",2:"l2",3:"l3",4:"l4",NONE:"",FIRST_QUARTILE:"l1",SECOND_QUARTILE:"l2",THIRD_QUARTILE:"l3",FOURTH_QUARTILE:"l4"};
 const frag = document.createDocumentFragment();
 yearDays.forEach(d => {
 const c = document.createElement("span");
@@ -1179,7 +1182,7 @@ c.className = `gh-cell ${lvls[d.contributionLevel]||""}`;
 c.title = `${d.contributionCount} contributions on ${d.date}`;
 frag.appendChild(c);
 });
-if(grid) { grid.innerHTML = ""; grid.appendChild(frag); }
+if(grid) { grid.innerHTML = ""; grid.classList.add("gh-grid"); grid.appendChild(frag); }
 } catch(e){ /* images remain as fallback */ }
 }
 
