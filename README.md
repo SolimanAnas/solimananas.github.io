@@ -55,7 +55,7 @@
   <path d="M760,22 L768,22 L771,18 L774,26 L777,22 L785,22" fill="none" stroke="#22c55e" stroke-width="1.2" opacity="0.4"/>
 </svg>
 
-**RN | Paramedic | Graph Designer | Web Developer**
+**RN, EMT | MBA | Graphic Designer | Healthcare Software Developer**
 
 Medical professional with 10+ years in emergency and prehospital care. I build practical tools for real-world clinical environments — lightweight, offline-first, and designed for the field.
 
@@ -187,7 +187,7 @@ Medical professional with 10+ years in emergency and prehospital care. I build p
 └── CV/
     ├── terminal.jpg
     ├── photo.png
-    └── Soliman_Anas_Medical_Systems_Support_CV.pdf
+    └── Soliman_Anas_CV.pdf
 ```
 
 <svg width="100%" height="16" viewBox="0 0 800 16" xmlns="http://www.w3.org/2000/svg">
@@ -214,11 +214,8 @@ Medical professional with 10+ years in emergency and prehospital care. I build p
   <a href="https://ae.linkedin.com/in/soliman-anas-05ba8b210">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://solimananas.github.io/CV/Soliman_Anas_Medical_Systems_Support_CV.pdf">
+  <a href="https://solimananas.github.io/CV/Soliman_Anas_CV.pdf">
     <img src="https://img.shields.io/badge/Download_CV-22c55e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV" />
-  </a>
-  <a href="https://wa.me/+971551788017">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </div>
 
