@@ -139,6 +139,7 @@ font-weight:600;
 text-decoration:none;
 }
 .skip-link:focus{top:12px}
+main:focus{outline:none}
 
 a:focus-visible,button:focus-visible{
 outline:2px solid var(--accent);
@@ -838,7 +839,7 @@ if(dark) document.documentElement.classList.add("dark");
 </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
 
 <!-- HERO -->
 <div class="hero fade">
@@ -1194,7 +1195,8 @@ document.querySelectorAll("section[id]").forEach(s => navObserver.observe(s));
 // BACK TO TOP
 const toTop = document.getElementById("toTop");
 window.addEventListener("scroll", () => toTop.classList.toggle("show", window.scrollY > 700), {passive:true});
-toTop.addEventListener("click", () => window.scrollTo({top:0, behavior:"smooth"}));
+const reduceMotion = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+toTop.addEventListener("click", () => window.scrollTo({top:0, behavior: reduceMotion ? "auto" : "smooth"}));
 
 // GITHUB ACTIVITY: live data from public APIs, cached for 6 hours; the section stays hidden if nothing loads
 const GH_USER = "SolimanAnas";
