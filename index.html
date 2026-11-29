@@ -3,7 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Soliman Anas Soliman | RN &middot; EMT &middot; Web Developer</title>
+<title>Soliman Anas Soliman | RN, EMT &middot; MBA &middot; Healthcare Software Developer</title>
+<meta name="description" content="Portfolio of Soliman Anas Soliman: emergency and critical care nurse, EMT Acting Supervisor at DCAS, LJMU MBA, and self-taught developer of healthcare apps including SmartCare and the DCAS CPG platform.">
+<meta name="author" content="Soliman Anas Soliman">
+<meta name="theme-color" content="#1e3a8a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soliman Anas Soliman | Healthcare Software Developer">
+<meta property="og:description" content="Emergency care nurse and self-taught developer of healthcare web and Android apps.">
+<meta property="og:url" content="https://solimananas.github.io/">
+<meta property="og:image" content="https://raw.githubusercontent.com/SolimanAnas/CPG-2025/main/images/image-01.png">
+<link rel="canonical" href="https://solimananas.github.io/">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
 
@@ -340,7 +349,43 @@ transition:gap .3s,color .3s;
 }
 
 .card-link:hover{gap:10px;color:var(--primary)}
-.card-link+.card-link{margin-left:16px}
+.card-link+.card-link{margin-left:0}
+
+.card{display:flex;flex-direction:column}
+.card p{flex:1}
+
+.card-links{display:flex;flex-wrap:wrap;gap:6px 16px}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+
+.tags span{
+font-size:.72rem;
+font-weight:600;
+color:var(--accent);
+background:var(--accent-soft);
+border-radius:6px;
+padding:2px 8px;
+transition:color .4s ease,background .4s ease;
+}
+
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+.btn-ghost{
+background:transparent;
+color:var(--accent);
+box-shadow:inset 0 0 0 1.5px var(--accent);
+}
+
+.btn-ghost:hover{color:#fff}
+
+.note{
+margin-top:20px;
+font-size:.85rem;
+color:var(--text-light);
+transition:color .4s ease;
+}
+
+section{scroll-margin-top:24px}
 
 /* TIMELINE */
 .timeline{
@@ -681,6 +726,7 @@ nav a{width:100%;padding:10px 14px}
 .hero{grid-template-columns:1fr;gap:32px;margin-bottom:48px;text-align:center}
 .hero-desc{margin-left:auto;margin-right:auto}
 .hero-divider{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
 .profile-img{margin:0 auto;max-width:220px}
 section{margin-bottom:44px}
 .summary-card{padding:24px}
@@ -706,6 +752,17 @@ section{margin-bottom:44px}
 }
 
 </style>
+<script>
+// Hide a GitHub widget whose third-party image fails, and the whole section if none load
+function ghHide(img){
+const card = img.closest(".gh-streak-card,.gh-contribution-card");
+if(card) card.style.display = "none";
+const sec = document.getElementById("github");
+if(!sec) return;
+const visible = [...sec.querySelectorAll(".gh-streak-card,.gh-contribution-card")].some(c => c.style.display !== "none");
+sec.style.display = visible ? "" : "none";
+}
+</script>
 </head>
 <body>
 
@@ -716,11 +773,12 @@ section{margin-bottom:44px}
 <header>
 <div class="logo">Soliman<span>.</span>Anas</div>
 <nav id="nav">
+<a href="#about">About</a>
 <a href="#projects">Projects</a>
 <a href="#experience">Experience</a>
+<a href="#education">Education</a>
 <a href="#skills">Skills</a>
 <a href="#contact">Contact</a>
-<a href="#github">GitHub</a>
 </nav>
 <div class="toggle-group">
 <button class="mobile-btn" id="mobileBtn" onclick="toggleMobile()" aria-label="Menu">
@@ -735,29 +793,32 @@ section{margin-bottom:44px}
 <img class="profile-img" src="https://raw.githubusercontent.com/SolimanAnas/CPG-2025/main/images/image-01.png" alt="Soliman Anas Soliman">
 <div class="hero-content">
 <h1>Soliman Anas Soliman</h1>
-<p class="hero-role">RN &middot; EMT &middot; Web Developer</p>
+<p class="hero-role">RN, EMT &middot; MBA &middot; Healthcare software developer</p>
 <div class="hero-divider"></div>
-<p class="hero-desc">Medical professional with more than 10 years of frontline pre-hospital experience combined with strong technical skills in web development, digital clinical tools, and mobile apps published on Google Play.</p>
-<a class="btn" href="CV/Soliman_Anas_Medical_Systems_Support_CV.pdf" target="_blank">
-Download CV
+<p class="hero-desc">Emergency and critical care nurse with over 10 years of clinical and leadership experience in Egypt and the UAE, currently EMT Acting Supervisor with Dubai Corporation for Ambulance Services. I design and build healthcare applications to solve problems I see first-hand in emergency care.</p>
+<div class="hero-actions">
+<a class="btn" href="#projects">
+View projects
 <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M15 18l6-6-6-6"/></svg>
 </a>
+<a class="btn btn-ghost" href="https://github.com/SolimanAnas" target="_blank" rel="noopener">GitHub profile</a>
+</div>
 </div>
 </div>
 
 <!-- SUMMARY -->
-<section class="fade">
+<section id="about" class="fade">
 <div class="section-head">
-<h2 class="section-title"><small>About</small>Professional Summary</h2>
+<h2 class="section-title"><small>About</small>Profile</h2>
 <div class="section-line"></div>
 </div>
 <div class="summary-card">
 <p>
-Medical professional with more than 10 years of frontline pre-hospital experience combined with strong technical skills in web development, digital clinical tools, and mobile apps published on Google Play.
+I am an emergency and critical care nurse with more than 10 years of clinical and leadership experience, working in pre-hospital care with DCAS at Dubai's airports since 2020. I hold an MBA from Liverpool John Moores University.
 <br><br>
-Developed and deployed a digital Clinical Practice Guidelines platform to improve accessibility of treatment protocols for EMS field staff.
+Alongside clinical work, I taught myself software development and have built and published web and Android apps used by healthcare staff and the public, including SmartCare and a study platform for the DCAS Clinical Practice Guidelines, which I built with management approval.
 <br><br>
-Designed responsive web applications optimized for mobile use during ambulance operations.
+<strong>Why computer science:</strong> I am applying to the University of East London MSc Computer Science (online) to build formal computing foundations for a career in digital health.
 </p>
 </div>
 </section>
@@ -765,28 +826,69 @@ Designed responsive web applications optimized for mobile use during ambulance o
 <!-- PROJECTS -->
 <section id="projects" class="fade">
 <div class="section-head">
-<h2 class="section-title"><small>Work</small>Technical Projects</h2>
+<h2 class="section-title"><small>Work</small>Software Projects</h2>
 <div class="section-line"></div>
 </div>
 <div class="cards">
 <div class="card">
+<span class="card-icon">📚</span>
+<h3>SmartCare</h3>
+<p>EMS and nursing learning platform with NREMT-style questions, flashcards, clinical scenarios, cloud sync and offline use. Published on Google Play.</p>
+<div class="tags"><span>JavaScript</span><span>PWA</span><span>Android (TWA)</span></div>
+<div class="card-links">
+<a class="card-link" href="https://play.google.com/store/apps/details?id=io.github.solimananas.smartcare" target="_blank" rel="noopener">Google Play &rarr;</a>
+<a class="card-link" href="https://solimananas.github.io/SmartCare/" target="_blank" rel="noopener">Live app &rarr;</a>
+<a class="card-link" href="https://github.com/SolimanAnas/SmartCare" target="_blank" rel="noopener">Source &rarr;</a>
+</div>
+</div>
+<div class="card">
 <span class="card-icon">🏥</span>
-<h3>DCAS Smart CPG</h3>
-<p>Clinical Practice Guidelines Progressive Web App designed for EMS operational environments providing rapid protocol access.</p>
-<a class="card-link" href="https://solimananas.github.io/CPG-2025/" target="_blank">Open Project &rarr;</a>
+<h3>DCAS CPG platform</h3>
+<p>Offline study platform for the DCAS Clinical Practice Guidelines, with practice questions and progress tracking. Built with management approval to give ambulance crews fast mobile access to treatment protocols.</p>
+<div class="tags"><span>JavaScript</span><span>PWA</span><span>Offline-first</span></div>
+<div class="card-links">
+<a class="card-link" href="https://solimananas.github.io/CPG-2025/" target="_blank" rel="noopener">Live app &rarr;</a>
+<a class="card-link" href="https://cpg.qzz.io/" target="_blank" rel="noopener">Mirror &rarr;</a>
+<a class="card-link" href="https://github.com/SolimanAnas/CPG-2025" target="_blank" rel="noopener">Source &rarr;</a>
+</div>
+</div>
+<div class="card">
+<span class="card-icon">🔌</span>
+<h3>Islamic Data API</h3>
+<p>Public REST API serving Quran, Hadith, Tafsir, Adhkar and prayer-time data: 13 hadith collections, 6,236 ayahs and 200+ cities.</p>
+<div class="tags"><span>Python</span><span>FastAPI</span><span>REST</span></div>
+<div class="card-links">
+<a class="card-link" href="https://github.com/SolimanAnas/islamic-api" target="_blank" rel="noopener">Source &rarr;</a>
+</div>
 </div>
 <div class="card">
 <span class="card-icon">🕌</span>
 <h3>Zad Al-Muslim</h3>
-<p>Islamic digital assistant including Tasbeeh counter and useful Muslim productivity tools. Available on Google Play.</p>
-<a class="card-link" href="https://play.google.com/store/apps/details?id=io.github.solimananas.twa" target="_blank">Get it on Google Play &rarr;</a>
-<a class="card-link" href="https://solimananas.github.io/Tasbee7/" target="_blank">Open Web App &rarr;</a>
+<p>Quran, Hadith and prayer app in five languages, with audio and speech-recognition memorisation. 500+ installs on Google Play, rated 5.0.</p>
+<div class="tags"><span>JavaScript</span><span>PWA</span><span>Android (TWA)</span></div>
+<div class="card-links">
+<a class="card-link" href="https://play.google.com/store/apps/details?id=io.github.solimananas.twa" target="_blank" rel="noopener">Google Play &rarr;</a>
+<a class="card-link" href="https://solimananas.github.io/Tasbee7/" target="_blank" rel="noopener">Live app &rarr;</a>
+<a class="card-link" href="https://github.com/SolimanAnas/Zad-Al-Muslim" target="_blank" rel="noopener">Source &rarr;</a>
+</div>
 </div>
 <div class="card">
-<span class="card-icon">📚</span>
-<h3>SmartCare</h3>
-<p>Offline-first clinical learning platform for healthcare professionals: study modules, flashcards, quizzes, ECG simulator and drug calculator. Available on Google Play.</p>
-<a class="card-link" href="https://play.google.com/store/apps/details?id=io.github.solimananas.smartcare" target="_blank">Get it on Google Play &rarr;</a>
+<span class="card-icon">🏋️</span>
+<h3>Forma</h3>
+<p>Fitness web app that detects exercises and counts repetitions from smartphone motion sensors.</p>
+<div class="tags"><span>TypeScript</span><span>PWA</span><span>Sensors</span></div>
+<div class="card-links">
+<a class="card-link" href="https://github.com/SolimanAnas/forma-workout-app" target="_blank" rel="noopener">Source &rarr;</a>
+</div>
+</div>
+<div class="card">
+<span class="card-icon">🎨</span>
+<h3>More work</h3>
+<p>All my published Android apps, and my graphic design portfolio: logos, business cards, flyers, YouTube covers and video editing.</p>
+<div class="card-links">
+<a class="card-link" href="https://play.google.com/store/search?q=pub:Soliman+Anas&amp;c=apps" target="_blank" rel="noopener">Google Play developer page &rarr;</a>
+<a class="card-link" href="https://solimananas.blogspot.com/" target="_blank" rel="noopener">Design portfolio &rarr;</a>
+</div>
 </div>
 </div>
 </section>
@@ -794,54 +896,109 @@ Designed responsive web applications optimized for mobile use during ambulance o
 <!-- EXPERIENCE -->
 <section id="experience" class="fade">
 <div class="section-head">
-<h2 class="section-title"><small>Career</small>Professional Experience</h2>
+<h2 class="section-title"><small>Career</small>Work Experience</h2>
 <div class="section-line"></div>
 </div>
 <div class="timeline">
 <div class="timeline-item">
-<h4>Dubai Corporation for Ambulance Services</h4>
-<span class="date">Emergency Medical Technician &middot; 2020 &ndash; Present</span>
-<p>Developed Smart CPG digital platform enabling rapid access to EMS clinical guidelines and improving field usability for ambulance crews.</p>
+<h4>Dubai Corporation for Ambulance Services (DCAS)</h4>
+<span class="date">EMT Acting Supervisor &middot; Dubai Airports (DXB and DWC) &middot; 08/2020 &ndash; present</span>
+<p>Oversee daily operations across 18 ambulance stations at Dubai's two airports, design and deliver training, and run performance reviews. Contributed to Clinical Practice Guideline updates, served on the JCI accreditation team, and built the Smart CPG platform, with approval, for fast mobile access to treatment protocols.</p>
 </div>
 <div class="timeline-item">
-<h4>Saudi German Hospital &ndash; Cairo</h4>
-<span class="date">Charge Nurse ICU &middot; 2019 &ndash; 2020</span>
-<p>Managed critically ill ventilated and hemodynamically unstable patients and participated in rapid response and cardiac arrest teams.</p>
+<h4>Freelance App Developer and Graphic Designer</h4>
+<span class="date">Remote, alongside clinical work &middot; 2019 &ndash; present</span>
+<p>Design, build and publish web and mobile apps (PWAs and Android), from idea to release on Google Play. Graphic design and video editing for clients.</p>
 </div>
 <div class="timeline-item">
-<h4>El-Galaa Military Hospital &ndash; Cairo</h4>
-<span class="date">ER / ICU Nurse &amp; Instructor &middot; 2015 &ndash; 2018</span>
-<p>Handled trauma, cardiac and emergency cases in high-acuity ER and ICU environments and participated in mass-casualty preparedness activities.</p>
+<h4>Saudi German Hospital, Cairo</h4>
+<span class="date">Charge Nurse, Intensive Care Unit &middot; 10/2019 &ndash; 06/2020</span>
+<p>Led ICU nursing shifts and coordinated daily unit operations. Rapid Response and Code Blue team member; mentored new staff.</p>
+</div>
+<div class="timeline-item">
+<h4>El-Galaa Military Hospital, Cairo</h4>
+<span class="date">ER/ICU Nurse Officer and Critical Area Instructor &middot; 04/2017 &ndash; 09/2019</span>
+<p>Supervised ER and ICU nursing staff in an 820-bed medical complex and led emergency response, training programmes and drills.</p>
+</div>
+<div class="timeline-item">
+<h4>El-Galaa Military Hospital, Cairo</h4>
+<span class="date">ER/ICU Staff Nurse (civilian) &middot; 06/2015 &ndash; 04/2017</span>
+<p>Delivered emergency and intensive care nursing and helped build patient care plans.</p>
 </div>
 </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="fade">
+<div class="section-head">
+<h2 class="section-title"><small>Learning</small>Education</h2>
+<div class="section-line"></div>
+</div>
+<div class="timeline">
+<div class="timeline-item">
+<h4>Master of Business Administration (MBA), With Merit</h4>
+<span class="date">Liverpool John Moores University, UK &middot; online, in association with Unicaf &middot; completed 10/2026</span>
+<p>Award confirmed by the Board of Examiners on 13/11/2026; formal conferral by the Academic Board pending.</p>
+</div>
+<div class="timeline-item">
+<h4>Professional Master's Degree in Emergency Nursing</h4>
+<span class="date">TECH Global University, Andorra &middot; online &middot; 07/2023 &ndash; 08/2024</span>
+<p>Private qualification, 60 ECTS.</p>
+</div>
+<div class="timeline-item">
+<h4>Postgraduate Certificate in Medical Transport for Nurses</h4>
+<span class="date">TECH Technological University &middot; online &middot; 12/2023 &ndash; 01/2024</span>
+<p>8 ECTS.</p>
+</div>
+<div class="timeline-item">
+<h4>Bachelor of Nursing Science</h4>
+<span class="date">Zagazig University, Egypt &middot; 06/2015</span>
+</div>
+</div>
+<p class="note">Certifications: ACLS and BLS (AHA), ITLS, PHTLS (NAEMT), PEPP, EMPACT, ICDL.</p>
 </section>
 
 <!-- SKILLS -->
 <section id="skills" class="fade">
 <div class="section-head">
-<h2 class="section-title"><small>Expertise</small>Skills</h2>
+<h2 class="section-title"><small>Expertise</small>Technical Skills</h2>
 <div class="section-line"></div>
 </div>
 <div class="skills-grid">
 <div class="skill-card">
-<span class="skill-icon">💊</span>
-<h4>Clinical Digital Tools</h4>
-<p>Guideline digitization, clinical learning apps, workflow optimization.</p>
+<span class="skill-icon">💻</span>
+<h4>Languages</h4>
+<p>JavaScript, TypeScript, Python, HTML, CSS, Kotlin (basic).</p>
+</div>
+<div class="skill-card">
+<span class="skill-icon">📱</span>
+<h4>Web and PWA</h4>
+<p>Responsive mobile-first apps, offline caching with service workers, installable PWAs, GitHub Pages hosting.</p>
 </div>
 <div class="skill-card">
 <span class="skill-icon">⚙️</span>
-<h4>Web Development</h4>
-<p>HTML, CSS, JavaScript, Progressive Web Applications.</p>
+<h4>Backend and APIs</h4>
+<p>REST API design with FastAPI.</p>
+</div>
+<div class="skill-card">
+<span class="skill-icon">🤖</span>
+<h4>Android</h4>
+<p>Publishing web apps to Google Play as Trusted Web Activities; Play Console releases.</p>
+</div>
+<div class="skill-card">
+<span class="skill-icon">🔧</span>
+<h4>Tools</h4>
+<p>Git and GitHub for version control and deployment.</p>
 </div>
 <div class="skill-card">
 <span class="skill-icon">🎨</span>
 <h4>Design</h4>
-<p>UI/UX design, Photoshop, operational interface design.</p>
+<p>UI design for mobile, Adobe Photoshop, Illustrator, After Effects.</p>
 </div>
 <div class="skill-card">
 <span class="skill-icon">🚑</span>
-<h4>Clinical</h4>
-<p>Trauma stabilization, airway management, EMS operations.</p>
+<h4>Clinical and leadership</h4>
+<p>Emergency and critical care, EMS operations, team supervision and training, protocol development.</p>
 </div>
 </div>
 </section>
@@ -849,7 +1006,7 @@ Designed responsive web applications optimized for mobile use during ambulance o
 <!-- GITHUB ANALYTICS -->
 <section id="github" class="fade">
 <div class="section-head">
-<h2 class="section-title"><small>Stats</small>GitHub Analytics</h2>
+<h2 class="section-title"><small>Activity</small>GitHub</h2>
 <div class="section-line"></div>
 </div>
 <div class="gh-analytics">
@@ -858,7 +1015,7 @@ Designed responsive web applications optimized for mobile use during ambulance o
 <h3>🔥 GitHub Stats</h3>
 </div>
 <div class="gh-streak-grid" id="streakData">
-<img src="https://github-readme-stats.shion.dev/api?username=SolimanAnas&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0b0b&icon_color=22c55e&title_color=22c55e&text_color=ffffff" alt="GitHub Stats" style="grid-column:1/-1;width:100%;height:auto;display:block;border-radius:8px" loading="lazy" />
+<img src="https://github-readme-stats.shion.dev/api?username=SolimanAnas&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0b0b&icon_color=22c55e&title_color=22c55e&text_color=ffffff" alt="GitHub Stats" onerror="ghHide(this)" style="grid-column:1/-1;width:100%;height:auto;display:block;border-radius:8px" />
 </div>
 </div>
 <div class="gh-contribution-card">
@@ -866,14 +1023,14 @@ Designed responsive web applications optimized for mobile use during ambulance o
 <h3>📅 Activity (last year)</h3>
 </div>
 <div id="ghGrid">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SolimanAnas&theme=react-dark&hide_border=true&bg_color=0b0b0b&color=22c55e&line=22c55e&point=ffffff&area=true" alt="Contribution Graph" style="width:100%;height:auto;display:block;border-radius:8px" loading="lazy" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SolimanAnas&theme=react-dark&hide_border=true&bg_color=0b0b0b&color=22c55e&line=22c55e&point=ffffff&area=true" alt="Contribution Graph" onerror="ghHide(this)" style="width:100%;height:auto;display:block;border-radius:8px" />
 </div>
 </div>
 <div class="gh-toplang gh-streak-card">
 <div class="gh-streak-header">
 <h3>📊 Top Languages</h3>
 </div>
-<img id="topLangsImg" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SolimanAnas&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0b0b&title_color=22c55e&text_color=ffffff" alt="Top Languages" loading="lazy" />
+<img id="topLangsImg" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SolimanAnas&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0b0b&title_color=22c55e&text_color=ffffff" alt="Top Languages" onerror="ghHide(this)" />
 </div>
 </div>
 </section>
@@ -891,19 +1048,31 @@ Designed responsive web applications optimized for mobile use during ambulance o
 </div>
 <div class="contact-item">
 <span class="contact-icon">📞</span>
-<p>+971 55 178 8017</p>
+<p><a href="tel:+971551788017">+971 55 178 8017</a></p>
 </div>
 <div class="contact-item">
 <span class="contact-icon">✉️</span>
-<p>Solimananas2012@gmail.com</p>
+<p><a href="mailto:SolimanAnas2012@gmail.com">SolimanAnas2012@gmail.com</a></p>
 </div>
 <div class="contact-item">
 <span class="contact-icon">🔗</span>
-<p><a href="https://www.linkedin.com/in/soliman-anas-05ba8b210/" target="_blank">LinkedIn &rarr;</a></p>
+<p><a href="https://www.linkedin.com/in/soliman-anas-05ba8b210/" target="_blank" rel="noopener">LinkedIn &rarr;</a></p>
 </div>
 <div class="contact-item">
 <span class="contact-icon">💻</span>
-<p><a href="https://github.com/SolimanAnas" target="_blank">github.com/SolimanAnas &rarr;</a></p>
+<p><a href="https://github.com/SolimanAnas" target="_blank" rel="noopener">github.com/SolimanAnas &rarr;</a></p>
+</div>
+<div class="contact-item">
+<span class="contact-icon">▶️</span>
+<p><a href="https://play.google.com/store/search?q=pub:Soliman+Anas&amp;c=apps" target="_blank" rel="noopener">Google Play apps &rarr;</a></p>
+</div>
+<div class="contact-item">
+<span class="contact-icon">🎨</span>
+<p><a href="https://solimananas.blogspot.com/" target="_blank" rel="noopener">Design portfolio &rarr;</a></p>
+</div>
+<div class="contact-item">
+<span class="contact-icon">⌨️</span>
+<p><a href="terminal.html">Terminal version of this site &rarr;</a></p>
 </div>
 </div>
 </section>
@@ -986,6 +1155,8 @@ const res = await fetch(`https://github-contributions-api.deno.dev/${GH_USER}.js
 clearTimeout(t);
 const data = await res.json();
 const {total, cur, longest} = calcStreak(data.contributions);
+[img, grid].forEach(el => { const c = el && el.closest(".gh-streak-card,.gh-contribution-card"); if(c) c.style.display = ""; });
+document.getElementById("github").style.display = "";
 if(img) img.outerHTML = `
 <div class="gh-stat">
 <div class="gh-stat-value">${cur}</div>

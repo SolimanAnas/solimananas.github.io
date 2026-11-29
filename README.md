@@ -55,7 +55,7 @@
   <path d="M760,22 L768,22 L771,18 L774,26 L777,22 L785,22" fill="none" stroke="#22c55e" stroke-width="1.2" opacity="0.4"/>
 </svg>
 
-**RN | Paramedic | Graph Designer | Web Developer**
+**RN, EMT | MBA | Graphic Designer | Healthcare Software Developer**
 
 Medical professional with 10+ years in emergency and prehospital care. I build practical tools for real-world clinical environments — lightweight, offline-first, and designed for the field.
 
