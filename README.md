@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3200&color=22C55E&center=true&vCenter=true&width=800&lines=Soliman+Anas+Soliman;RN+%7C+Paramedic+%7C+Web+Developer;Clinical+Systems+Builder;Bridging+Medicine+%26+Technology" alt="Typing Header" />
+<img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3200&color=22C55E&center=true&vCenter=true&width=800&lines=Soliman+Anas+Soliman;RN+%7C+Acting+EMS+Supervisor+%7C+Web+Developer;Clinical+Systems+Builder;Bridging+Medicine+%26+Technology" alt="Typing Header" />
 <br/><br/>
 <img src="https://komarev.com/ghpvc/?username=SolimanAnas&label=Profile+Views&color=22c55e&style=for-the-badge" alt="Profile Views" />
 
@@ -55,7 +55,7 @@
   <path d="M760,22 L768,22 L771,18 L774,26 L777,22 L785,22" fill="none" stroke="#22c55e" stroke-width="1.2" opacity="0.4"/>
 </svg>
 
-**RN, EMT | MBA | Graphic Designer | Healthcare Software Developer**
+**RN | MBA | Graphic Designer | Healthcare Software Developer**
 
 Medical professional with 10+ years in emergency and prehospital care. I build practical tools for real-world clinical environments — lightweight, offline-first, and designed for the field.
 
