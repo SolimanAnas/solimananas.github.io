@@ -25,7 +25,8 @@
       "namespace": "android_app",
       "package_name": "io.github.solimananas.neonrail",
       "sha256_cert_fingerprints": [
-        "93:E4:31:AB:E9:80:CE:F3:B2:9C:1E:8A:2C:B2:EE:75:5B:BF:3C:8B:9A:C4:AB:34:C0:AE:EB:79:E8:71:11:13"
+        "93:E4:31:AB:E9:80:CE:F3:B2:9C:1E:8A:2C:B2:EE:75:5B:BF:3C:8B:9A:C4:AB:34:C0:AE:EB:79:E8:71:11:13",
+        "08:F4:3B:4D:1E:4F:6F:98:C3:D7:97:12:0F:46:09:4E:D0:ED:3D:C4:B5:7D:A2:9C:27:05:67:3E:18:98:AA:E2"
       ]
     }
   }
