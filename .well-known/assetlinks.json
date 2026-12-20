@@ -18,5 +18,15 @@
         "29:07:36:E7:FF:AA:AC:8B:A3:B4:8D:4E:E7:5F:3A:12:DE:14:9B:70:69:08:40:66:CE:96:C3:8A:BF:B6:BE:4D"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.solimananas.neonrail",
+      "sha256_cert_fingerprints": [
+        "93:E4:31:AB:E9:80:CE:F3:B2:9C:1E:8A:2C:B2:EE:75:5B:BF:3C:8B:9A:C4:AB:34:C0:AE:EB:79:E8:71:11:13"
+      ]
+    }
   }
 ]
